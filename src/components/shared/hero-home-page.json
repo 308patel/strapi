@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_shared_hero_home_pages",
+  "info": {
+    "displayName": "HeroHomePage",
+    "icon": "house"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "description": {
+      "type": "customField",
+      "customField": "plugin::jodit-editor.jodit",
+      "options": {
+        "height": 400,
+        "readonly": false,
+        "buttons": "source, bold, italic, underline, strikethrough, superscript, subscript, eraser, font, fontsize, brush, paragraph, classSpan, |, ul, ol, indent, outdent, left, center, right, justify, |, link, unlink, strapiMedia, image, file, video, table, hr, symbols, lineHeight, |, copy, cut, paste, copyformat, selectall, undo, redo, fullsize, print, preview, find, spellcheck, about",
+        "toolbar": true,
+        "fonts": "",
+        "webp": ""
+      }
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,44 @@
+{
+  "collectionName": "components_shared_heroes",
+  "info": {
+    "displayName": "Hero",
+    "icon": "rocket"
+  },
+  "options": {},
+  "attributes": {
+    "tech": {
+      "type": "string",
+      "required": true
+    },
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "description1": {
+      "type": "customField",
+      "customField": "plugin::ckeditor5.CKEditor",
+      "options": {
+        "preset": "defaultHtml"
+      },
+      "required": false
+    },
+    "descr": {
+      "type": "customField",
+      "customField": "plugin::jodit-editor.jodit",
+      "options": {
+        "height": 400,
+        "readonly": false,
+        "buttons": "source, bold, italic, underline, strikethrough, superscript, subscript, eraser, font, fontsize, brush, paragraph, classSpan, |, ul, ol, indent, outdent, left, center, right, justify, |, link, unlink, strapiMedia, image, file, video, table, hr, symbols, lineHeight, |, copy, cut, paste, copyformat, selectall, undo, redo, fullsize, print, preview, find, spellcheck, about",
+        "toolbar": true,
+        "fonts": "",
+        "fontSizes": "12,14,16,18,20,24,28, 30,32,36,38, 40, 42",
+        "webp": ""
+      }
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,35 @@
+{
+  "collectionName": "components_shared_overviews",
+  "info": {
+    "displayName": "Overview",
+    "icon": "apps"
+  },
+  "options": {},
+  "attributes": {
+    "projects": {
+      "type": "string"
+    },
+    "project_text": {
+      "type": "string"
+    },
+    "clients": {
+      "type": "string"
+    },
+    "client_text": {
+      "type": "string"
+    },
+    "experts": {
+      "type": "string"
+    },
+    "expert_text": {
+      "type": "string"
+    },
+    "hours": {
+      "type": "string"
+    },
+    "hours_text": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,86 @@
+{
+  "kind": "collectionType",
+  "collectionName": "home_pages",
+  "info": {
+    "singularName": "home-page",
+    "pluralName": "home-pages",
+    "displayName": "HomePage"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "HeroHomePage": {
+      "type": "component",
+      "component": "shared.hero-home-page",
+      "repeatable": false
+    },
+    "Overview": {
+      "type": "component",
+      "component": "shared.overview",
+      "repeatable": true
+    },
+    "Listhome": {
+      "type": "customField",
+      "customField": "plugin::jodit-editor.jodit",
+      "options": {
+        "height": 400,
+        "readonly": false,
+        "buttons": "source, bold, italic, underline, strikethrough, superscript, subscript, eraser, font, fontsize, brush, paragraph, classSpan, |, ul, ol, indent, outdent, left, center, right, justify, |, link, unlink, strapiMedia, image, file, video, table, hr, symbols, lineHeight, |, copy, cut, paste, copyformat, selectall, undo, redo, fullsize, print, preview, find, spellcheck, about",
+        "toolbar": true,
+        "fonts": "",
+        "webp": ""
+      }
+    },
+    "HomeBanner": {
+      "type": "component",
+      "component": "shared.home-banner",
+      "repeatable": true
+    },
+    "processs": {
+      "type": "component",
+      "component": "shared.multiple",
+      "repeatable": false
+    },
+    "OurServices": {
+      "type": "component",
+      "component": "shared.our-services",
+      "repeatable": true
+    },
+    "OurProjects": {
+      "type": "component",
+      "component": "shared.our-projects",
+      "repeatable": true
+    },
+    "WhyInnvonix": {
+      "type": "component",
+      "component": "shared.why-innvonix",
+      "repeatable": false
+    },
+    "EngagementModel": {
+      "type": "component",
+      "component": "shared.engagement-model",
+      "repeatable": false
+    },
+    "industries": {
+      "type": "enumeration",
+      "enum": [
+        "Healthcare",
+        "E-commerce & Retail",
+        "Banking & Finance",
+        "Event Management",
+        "Tours & Travels",
+        "Foods & Restaurants",
+        "Education",
+        "Cyber Security",
+        "Hospitality"
+      ]
+    },
+    "Home": {
+      "type": "component",
+      "component": "shared.home-banner",
+      "repeatable": true
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "collectionName": "components_shared_project_details",
+  "info": {
+    "displayName": "Project details",
+    "icon": "stack"
+  },
+  "options": {},
+  "attributes": {
+    "project_completed": {
+      "type": "string",
+      "required": true
+    },
+    "projects_completed_text": {
+      "type": "string",
+      "required": true
+    },
+    "hr_exp": {
+      "type": "string",
+      "required": true
+    },
+    "hr_exp_text": {
+      "type": "string",
+      "required": true
+    },
+    "experienced_developers": {
+      "type": "string",
+      "required": true
+    },
+    "experienced_developers_text": {
+      "type": "string",
+      "required": true
+    }
+  },
+  "config": {}
+}

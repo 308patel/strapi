@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_shared_specializations",
+  "info": {
+    "displayName": "Specialization"
+  },
+  "options": {},
+  "attributes": {
+    "technology": {
+      "type": "string",
+      "required": true
+    },
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  },
+  "config": {}
+}

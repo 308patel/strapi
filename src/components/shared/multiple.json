@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_shared_multiples",
+  "info": {
+    "displayName": "multiple"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "first": {
+      "type": "component",
+      "component": "shared.our-process",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

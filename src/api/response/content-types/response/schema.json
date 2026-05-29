@@ -1,0 +1,30 @@
+{
+  "kind": "collectionType",
+  "collectionName": "responses",
+  "info": {
+    "singularName": "response",
+    "pluralName": "responses",
+    "displayName": "Responses"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "HireDeveloperPage": {
+      "type": "dynamiczone",
+      "components": [
+        "shared.hero",
+        "shared.project-details",
+        "shared.why-hire",
+        "shared.projects",
+        "shared.specialization",
+        "shared.reviews"
+      ]
+    }
+  }
+}

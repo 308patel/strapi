@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_shared_why_technologies",
+  "info": {
+    "displayName": "WhyTechnology",
+    "icon": "twitter"
+  },
+  "options": {},
+  "attributes": {
+    "whyhire": {
+      "type": "component",
+      "component": "shared.why-hire",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

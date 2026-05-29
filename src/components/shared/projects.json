@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_shared_projects",
+  "info": {
+    "displayName": "Projects"
+  },
+  "options": {},
+  "attributes": {
+    "Title": {
+      "type": "string",
+      "required": true
+    },
+    "projects": {
+      "type": "component",
+      "component": "shared.rich-text",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

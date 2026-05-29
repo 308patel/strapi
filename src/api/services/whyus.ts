@@ -1,0 +1,5 @@
+/**
+ * whyus service
+ */
+
+export default () => ({});

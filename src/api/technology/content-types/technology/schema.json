@@ -1,0 +1,40 @@
+{
+  "kind": "collectionType",
+  "collectionName": "technologies",
+  "info": {
+    "singularName": "technology",
+    "pluralName": "technologies",
+    "displayName": "Technology"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "tech1": {
+      "type": "component",
+      "component": "shared.specialization",
+      "repeatable": false
+    },
+    "tech2": {
+      "type": "component",
+      "component": "shared.specialization",
+      "repeatable": false
+    },
+    "tech3": {
+      "type": "component",
+      "component": "shared.specialization",
+      "repeatable": false
+    },
+    "tech4": {
+      "type": "component",
+      "component": "shared.specialization",
+      "repeatable": false
+    },
+    "expert": {
+      "type": "component",
+      "component": "shared.why-hire",
+      "repeatable": true
+    }
+  }
+}
